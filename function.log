@@ -1,101 +1,117 @@
-2026-12-08 15:26:50,786 - WARNING - [EPG映射] 所有 EPG 源均加载失败，将使用默认数字 ID
-2026-12-08 15:26:50,857 - INFO - url: https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u 获取成功，判断为m3u格式
-2026-12-08 15:26:50,859 - INFO - url: https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u 抓取成功，包含频道分类: 🕘️更新时间, 📺央视频道, 💰央视付费频道, 📡卫视频道, ☘️广东频道, ☘️浙江频道, ☘️北京频道, ☘️上海频道, ☘️重庆频道, ☘️江苏频道, ☘️辽宁频道, ☘️湖南频道, ☘️湖北频道, ☘️广西频道, ☘️天津频道, ☘️四川频道, ☘️陕西频道, ☘️福建频道, ☘️海南频道, ☘️河南频道, ☘️河北频道, ☘️贵州频道, ☘️甘肃频道, ☘️新疆频道, ☘️山东频道, ☘️山西频道, ☘️安徽频道, ☘️宁夏频道, ☘️吉林频道, ☘️内蒙古频道, ☘️云南频道, ☘️青海频道, ☘️黑龙江频道, 🌊港·澳·台, 🎬电影频道, 🏀体育频道, 🪁动画频道, 🎮游戏频道, 🎵音乐频道, 🏛经典剧场
-2026-12-08 15:26:50,934 - INFO - url: https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8 获取成功，判断为m3u格式
-2026-12-08 15:26:50,935 - INFO - url: https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8 抓取成功，包含频道分类: 央视频道" response-time="34ms, 央视频道" response-time="57ms, 央视频道" response-time="62ms, General, 央视频道" response-time="120ms, 央视频道" response-time="31ms, 央视频道" response-time="33ms, 央视频道" response-time="35ms, 央视频道" response-time="30ms, 央视频道" response-time="29ms, 央视频道" response-time="32ms, News, 卡通频道" response-time="36ms, 卫视频道" response-time="120ms, 卫视频道" response-time="35ms, 卫视频道" response-time="28ms, 卫视频道" response-time="29ms, 卫视频道" response-time="34ms, 卫视频道" response-time="36ms, 卫视频道" response-time="32ms, 卫视频道" response-time="33ms, 卫视频道" response-time="47ms, 卫视频道" response-time="30ms, 卫视频道" response-time="19ms, 卫视频道" response-time="39ms, 卫视频道" response-time="40ms, 卫视频道" response-time="59ms, 卫视台" tvg-id="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png, 卫视频道" response-time="31ms, 卫视频道" response-time="37ms, 卫视频道" response-time="42ms, 卫视频道" response-time="38ms, 卫视频道" response-time="45ms, 卫视频道" response-time="25ms, 卫视台" tvg-id="凤凰中文" tvg-logo="https://live.fanmingming.com/tv/fenghuangzhongwen.png, 其他频道" response-time="120ms, 卫视台" tvg-id="凤凰资讯" tvg-logo="https://live.fanmingming.com/tv/fenghuangzixun.png, 卡通频道" response-time="33ms, 卡通频道" response-time="34ms, 卡通频道" response-time="45ms, 卡通频道" response-time="53ms, 湖南台" tvg-id="金鹰卡通" tvg-logo="https://live.fanmingming.com/tv/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png
-2026-12-08 15:26:50,966 - INFO - url: https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u 获取成功，判断为m3u格式
-2026-12-08 15:26:50,967 - INFO - url: https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u 抓取成功，包含频道分类: 央视频道, 卫视频道, 浙江频道, 内蒙频道
-2026-12-08 15:26:51,030 - INFO - url: https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u 获取成功，判断为m3u格式
-2026-12-08 15:26:51,031 - INFO - url: https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u 抓取成功，包含频道分类: 央视频道, 卫视频道, 电影频道, 数字频道, 儿童频道, 地方频道, 纪录频道, 解说频道, 音乐频道, 春晚频道, 更新时间
-2026-12-08 15:26:51,091 - INFO - url: https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv.m3u8 获取成功，判断为m3u格式
-2026-12-08 15:26:51,091 - INFO - url: https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv.m3u8 抓取成功，包含频道分类: 央视频道" response-time="34ms, 央视频道" response-time="57ms, 央视频道" response-time="62ms, General, 央视频道" response-time="120ms, 央视频道" response-time="31ms, 央视频道" response-time="33ms, 央视频道" response-time="35ms, 央视频道" response-time="30ms, 央视频道" response-time="29ms, 央视频道" response-time="32ms, News, 卡通频道" response-time="36ms
-2026-12-08 15:26:51,487 - INFO - [酒店源] 开始抓取...
-2026-12-08 15:26:51,488 - WARNING - [酒店源] 未获取到节点数据
-2026-12-08 15:26:51,488 - INFO - [酒店源] 合并完成，共添加 0 个 URL
-2026-12-08 15:26:51,488 - INFO - [质量检测] 开始...
-2026-12-08 15:26:51,489 - INFO - 开始质量检测，共 1057 个 URL，并发数 80，HTTP 超时 3.5s，FFprobe 启用，超时 3.5s，深度探测启用，超时 5.0s，最小速度 2500kbps
-2026-12-08 15:41:57,693 - INFO - 质量检测完成: 总计=833 通过=505 失败=94 超时=121 错误=113
-2026-12-08 15:41:57,694 - INFO - 过滤后: 保留 488 个有效源，移除 418 个失效源
-2026-12-08 15:41:57,694 - INFO - [黑名单建议] 以下域名检测频繁失败，可考虑加入 url_blacklist：
-2026-12-08 15:41:57,694 - INFO -   https://stream1.freetv.fun  失败次数=66  (failed=66)
-2026-12-08 15:41:57,694 - INFO -   http://[2409:8087:8:21::18]  失败次数=41  (error=41)
-2026-12-08 15:41:57,694 - INFO -   https://zby.130519.xyz  失败次数=19  (error=19)
-2026-12-08 15:41:57,694 - INFO -   https://live.264788.xyz  失败次数=19  (error=19)
-2026-12-08 15:41:57,694 - INFO -   http://101.66.195.54:9901  失败次数=18  (timeout=18)
-2026-12-08 15:41:57,694 - INFO -   http://101.66.194.151:9901  失败次数=17  (timeout=17)
-2026-12-08 15:41:57,694 - INFO -   http://101.66.198.48:9901  失败次数=17  (timeout=17)
-2026-12-08 15:41:57,694 - INFO -   https://hls-gateway.vpstv.net  失败次数=16  (failed=16)
-2026-12-08 15:41:57,694 - INFO -   http://101.66.194.75:9901  失败次数=13  (timeout=13)
-2026-12-08 15:41:57,694 - INFO -   http://101.66.199.201:9901  失败次数=12  (timeout=12)
-2026-12-08 15:41:57,694 - INFO -   http://101.66.198.68:9901  失败次数=11  (timeout=11)
-2026-12-08 15:41:57,694 - INFO -   https://epg.pw  失败次数=9  (failed=4, timeout=5)
-2026-12-08 15:41:57,694 - INFO -   http://iptv.huuc.edu.cn  失败次数=7  (timeout=7)
-2026-12-08 15:41:57,694 - INFO -   https://smart.pendy.dpdns.org  失败次数=7  (error=7)
-2026-12-08 15:41:57,694 - INFO -   http://php.jdshipin.com  失败次数=7  (failed=2, timeout=5)
-2026-12-08 15:41:57,694 - INFO -   http://112.123.243.37:50085  失败次数=7  (timeout=7)
-2026-12-08 15:41:57,694 - INFO -   http://shangyan-livod-cdn.cmsrict.com  失败次数=6  (timeout=6)
-2026-12-08 15:41:57,694 - INFO -   http://207.56.13.146:81  失败次数=5  (timeout=5)
-2026-12-08 15:41:57,694 - INFO -   https://www.freetv.top  失败次数=5  (failed=5)
-2026-12-08 15:41:57,694 - INFO -   http://[2409:8087:1a01:df::4077]  失败次数=5  (error=5)
-2026-12-08 15:41:57,694 - INFO -   http://bztv.tvbus.cc:8081  失败次数=4  (error=4)
-2026-12-08 15:41:57,694 - INFO -   http://[2409:8087:1a0a:df::404b]  失败次数=4  (error=4)
-2026-12-08 15:41:57,694 - INFO -   http://204.12.221.218:8181  失败次数=4  (error=4)
-2026-12-08 15:41:57,694 - INFO -   http://198.204.228.26  失败次数=3  (error=3)
-2026-12-08 15:41:57,694 - INFO -   http://ottrrs.hl.chinamobile.com  失败次数=3  (timeout=3)
-2026-12-08 15:41:57,694 - INFO -   http://z.b.bkpcp.top  失败次数=3  (timeout=3)
-2026-12-08 15:41:57,694 - INFO -   https://txmov2.a.kwimgs.com  失败次数=3  (failed=1, timeout=2)
-2026-12-08 15:41:57,694 - INFO -   https://liveout.xntv.tv  失败次数=3  (timeout=3)
-2026-12-08 15:41:57,694 - INFO -   https://litv.tzh911.qzz.io  失败次数=3  (failed=3)
-2026-12-08 15:41:57,694 - INFO -   http://173.208.212.130:8181  失败次数=2  (error=2)
-2026-12-08 15:41:57,694 - INFO -   http://110.72.84.47:808  失败次数=2  (timeout=2)
-2026-12-08 15:41:57,694 - INFO -   http://69.30.245.50  失败次数=2  (error=2)
-2026-12-08 15:41:57,694 - INFO -   http://112.27.5.218:9901  失败次数=2  (timeout=2)
-2026-12-08 15:41:57,694 - INFO -   http://gslbmgsplive.miguvideo.com  失败次数=2  (failed=2)
-2026-12-08 15:41:57,695 - INFO -   http://rrs01.hw.gmcc.net:8088  失败次数=2  (timeout=2)
-2026-12-08 15:41:57,695 - INFO -   http://ott.mobaibox.com  失败次数=2  (timeout=2)
-2026-12-08 15:41:57,695 - INFO -   http://38.64.72.148:80  失败次数=2  (failed=2)
-2026-12-08 15:41:57,695 - INFO -   https://7612-5516-affc-d88b.kylintv.tv  失败次数=2  (error=2)
-2026-12-08 15:41:57,695 - INFO -   https://cdn6.163189.xyz  失败次数=2  (error=2)
-2026-12-08 15:41:57,695 - INFO -   http://cctvtxyh5c.liveplay.myqcloud.com  失败次数=2  (failed=2)
-2026-12-08 15:41:57,695 - INFO -   https://cdn12.178.indevs.in  失败次数=2  (failed=2)
-2026-12-08 15:41:57,695 - INFO -   http://112.30.73.119:229  失败次数=1  (error=1)
-2026-12-08 15:41:57,695 - INFO -   http://110.72.84.64:808  失败次数=1  (timeout=1)
-2026-12-08 15:41:57,695 - INFO -   http://112.30.73.119:9901  失败次数=1  (error=1)
-2026-12-08 15:41:57,695 - INFO -   https://migu.188766.xyz  失败次数=1  (timeout=1)
-2026-12-08 15:41:57,695 - INFO -   https://myip.pdtvhd.com  失败次数=1  (failed=1)
-2026-12-08 15:41:57,695 - INFO -   https://event.pull.hebtv.com  失败次数=1  (timeout=1)
-2026-12-08 15:41:57,695 - INFO -   http://[2409:8087:1a01:df::4033]  失败次数=1  (error=1)
-2026-12-08 15:41:57,695 - INFO -   http://[2409:8087:1:20:20::2c]  失败次数=1  (error=1)
-2026-12-08 15:41:57,695 - INFO -   http://[2409:8087:1a0b:df::4013]  失败次数=1  (error=1)
-2026-12-08 15:41:57,695 - INFO -   http://gxyd.484947.xyz  失败次数=1  (failed=1)
-2026-12-08 15:41:57,695 - INFO -   http://104.152.209.49:8181  失败次数=1  (error=1)
-2026-12-08 15:41:57,695 - INFO -   http://111.59.139.82:11888  失败次数=1  (timeout=1)
-2026-12-08 15:41:57,695 - INFO -   http://tvcdn.stream3.hndt.com  失败次数=1  (failed=1)
-2026-12-08 15:41:57,695 - INFO -   http://l.cztvcloud.com  失败次数=1  (timeout=1)
-2026-12-08 15:41:57,695 - INFO -   https://idclive.hljtv.com:4430  失败次数=1  (timeout=1)
-2026-12-08 15:41:57,695 - INFO -   http://175.8.214.163:9002  失败次数=1  (timeout=1)
-2026-12-08 15:41:57,695 - INFO -   http://[2409:8087:1a01:df::4030]  失败次数=1  (error=1)
-2026-12-08 15:41:57,695 - INFO -   http://goo.bkpcp.top  失败次数=1  (timeout=1)
-2026-12-08 15:41:57,695 - INFO -   http://[2409:8087:2001:20:2800:0:df6e:eb0b]  失败次数=1  (error=1)
-2026-12-08 15:41:57,695 - INFO -   http://43.152.224.209  失败次数=1  (timeout=1)
-2026-12-08 15:41:57,695 - INFO -   http://smt.1678520.xyz  失败次数=1  (failed=1)
-2026-12-08 15:41:57,695 - INFO -   http://cdn9.163189.xyz  失败次数=1  (timeout=1)
-2026-12-08 15:41:57,695 - INFO -   http://php.jdshipin.com:8880  失败次数=1  (timeout=1)
-2026-12-08 15:41:57,695 - INFO -   http://phoneqq.qing.mgtv.com  失败次数=1  (failed=1)
-2026-12-08 15:41:57,695 - INFO -   http://t.061899.xyz  失败次数=1  (failed=1)
-2026-12-08 15:41:57,695 - INFO -   http://[2409:8087:5e00:24::2d]  失败次数=1  (error=1)
-2026-12-08 15:41:57,695 - INFO -   http://[2409:8087:1a0b:df::4002]  失败次数=1  (error=1)
-2026-12-08 15:41:57,695 - INFO -   http://[2409:8087:2001:20:2800:0:df6e:eb18]  失败次数=1  (error=1)
-2026-12-08 15:41:57,695 - INFO -   https://iptv.catvod.com  失败次数=1  (failed=1)
-2026-12-08 15:41:57,695 - INFO -   http://31.43.191.125:8080  失败次数=1  (failed=1)
-2026-12-08 15:41:57,695 - INFO - [质量检测] 完成
-2026-12-08 15:41:57,696 - INFO - [频道] CCTV1 线路从 11 截断至 8
-2026-12-08 15:41:57,696 - INFO - [频道] CCTV2 线路从 9 截断至 8
-2026-12-08 15:41:57,696 - INFO - [频道] CCTV4 线路从 17 截断至 8
-2026-12-08 15:41:57,697 - INFO - [频道] CCTV11 线路从 10 截断至 8
-2026-12-08 15:41:57,697 - INFO - [频道] CCTV12 线路从 11 截断至 8
-2026-12-08 15:41:57,697 - INFO - [频道] CCTV13 线路从 9 截断至 8
-2026-12-08 15:41:57,698 - INFO - [频道] CCTV14 线路从 10 截断至 8
-2026-12-08 15:41:57,700 - INFO - [频道] 黑龙江卫视 线路从 9 截断至 8
-2026-12-08 15:41:57,700 - INFO - [频道] 江西卫视 线路从 9 截断至 8
-2026-12-08 15:41:57,701 - INFO - [频道] 宁夏卫视 线路从 12 截断至 8
+2026-12-09 14:41:42,544 - WARNING - [EPG映射] 所有 EPG 源均加载失败，将使用默认数字 ID
+2026-12-09 14:41:42,630 - INFO - url: https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u 获取成功，判断为m3u格式
+2026-12-09 14:41:42,633 - INFO - url: https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u 抓取成功，包含频道分类: 🕘️更新时间, 📺央视频道, 💰央视付费频道, 📡卫视频道, ☘️广东频道, ☘️浙江频道, ☘️北京频道, ☘️上海频道, ☘️重庆频道, ☘️江苏频道, ☘️辽宁频道, ☘️湖南频道, ☘️湖北频道, ☘️广西频道, ☘️天津频道, ☘️四川频道, ☘️陕西频道, ☘️福建频道, ☘️海南频道, ☘️河南频道, ☘️河北频道, ☘️贵州频道, ☘️甘肃频道, ☘️新疆频道, ☘️山东频道, ☘️山西频道, ☘️安徽频道, ☘️宁夏频道, ☘️吉林频道, ☘️内蒙古频道, ☘️云南频道, ☘️青海频道, ☘️黑龙江频道, 🌊港·澳·台, 🎬电影频道, 🏀体育频道, 🪁动画频道, 🎮游戏频道, 🎵音乐频道, 🏛经典剧场
+2026-12-09 14:41:42,711 - INFO - url: https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8 获取成功，判断为m3u格式
+2026-12-09 14:41:42,712 - INFO - url: https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8 抓取成功，包含频道分类: 央视频道" response-time="62ms, 央视频道" response-time="120ms, 央视频道" response-time="46ms, 央视频道" response-time="48ms, 央视频道" response-time="63ms, 央视频道" response-time="76ms, 央视频道" response-time="66ms, 央视频道" response-time="49ms, 体育频道" response-time="48ms, 体育频道" response-time="39ms, 央视频道" response-time="69ms, 央视频道" response-time="30ms, 央视频道" response-time="38ms, 央视频道" response-time="39ms, 央视频道" response-time="34ms, 央视频道" response-time="41ms, 央视频道" response-time="40ms, 央视频道" response-time="44ms, News, 卡通频道" response-time="36ms, 央视频道" response-time="43ms, 卫视频道" response-time="48ms, 卫视频道" response-time="120ms, 卫视频道" response-time="51ms, 卫视频道" response-time="35ms, 卫视频道" response-time="56ms, 卫视频道" response-time="49ms, 卫视频道" response-time="55ms, 卫视频道" response-time="39ms, 卫视台" tvg-id="河南卫视" tvg-logo="https://live.fanmingming.com/tv/河南卫视.png, 卫视频道" response-time="54ms, 卫视频道" response-time="53ms, 卫视频道" response-time="38ms, 卫视频道" response-time="40ms, 卫视频道" response-time="52ms, 卫视频道" response-time="62ms, 卫视频道" response-time="66ms, 卫视频道" response-time="50ms, 卫视频道" response-time="64ms, 卫视频道" response-time="99ms, 卫视频道" response-time="79ms, 卫视频道" response-time="37ms, 卫视频道" response-time="43ms, 卫视频道" response-time="32ms, 卫视频道" response-time="42ms, 卫视频道" response-time="61ms, 卫视频道" response-time="110ms, 卫视频道" response-time="59ms, 卫视频道" response-time="98ms, 卫视台" tvg-id="凤凰中文" tvg-logo="https://live.fanmingming.com/tv/fenghuangzhongwen.png, 其他频道" response-time="120ms, 卫视台" tvg-id="凤凰资讯" tvg-logo="https://live.fanmingming.com/tv/fenghuangzixun.png, 卡通频道" response-time="44ms, 湖南台" tvg-id="金鹰卡通" tvg-logo="https://live.fanmingming.com/tv/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png
+2026-12-09 14:41:42,785 - INFO - url: https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u 获取成功，判断为m3u格式
+2026-12-09 14:41:42,785 - INFO - url: https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u 抓取成功，包含频道分类: 央视频道, 卫视频道, 浙江频道, 内蒙频道
+2026-12-09 14:41:42,867 - INFO - url: https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u 获取成功，判断为m3u格式
+2026-12-09 14:41:42,867 - INFO - url: https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u 抓取成功，包含频道分类: 央视频道, 卫视频道, 电影频道, 数字频道, 儿童频道, 地方频道, 纪录频道, 解说频道, 音乐频道, 春晚频道, 更新时间
+2026-12-09 14:41:42,987 - INFO - url: https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv.m3u8 获取成功，判断为m3u格式
+2026-12-09 14:41:42,988 - INFO - url: https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv.m3u8 抓取成功，包含频道分类: 央视频道" response-time="62ms, 央视频道" response-time="120ms, 央视频道" response-time="46ms, 央视频道" response-time="48ms, 央视频道" response-time="63ms, 央视频道" response-time="76ms, 央视频道" response-time="66ms, 央视频道" response-time="49ms, 体育频道" response-time="48ms, 体育频道" response-time="39ms, 央视频道" response-time="69ms, 央视频道" response-time="30ms, 央视频道" response-time="38ms, 央视频道" response-time="39ms, 央视频道" response-time="34ms, 央视频道" response-time="41ms, 央视频道" response-time="40ms, 央视频道" response-time="44ms, News, 卡通频道" response-time="36ms, 央视频道" response-time="43ms
+2026-12-09 14:41:43,437 - INFO - [酒店源] 开始抓取...
+2026-12-09 14:41:43,437 - WARNING - [酒店源] 未获取到节点数据
+2026-12-09 14:41:43,438 - INFO - [酒店源] 合并完成，共添加 0 个 URL
+2026-12-09 14:41:43,438 - INFO - [质量检测] 开始...
+2026-12-09 14:41:43,438 - INFO - 开始质量检测，共 1145 个 URL，并发数 80，HTTP 超时 3.5s，FFprobe 启用，超时 3.5s，深度探测启用，超时 5.0s，最小速度 2500kbps
+2026-12-09 15:05:47,435 - INFO - 质量检测完成: 总计=909 通过=650 失败=89 超时=56 错误=114
+2026-12-09 15:05:47,436 - INFO - 过滤后: 保留 701 个有效源，移除 319 个失效源
+2026-12-09 15:05:47,436 - INFO - [黑名单建议] 以下域名检测频繁失败，可考虑加入 url_blacklist：
+2026-12-09 15:05:47,437 - INFO -   https://stream1.freetv.fun  失败次数=66  (failed=66)
+2026-12-09 15:05:47,437 - INFO -   http://[2409:8087:8:21::18]  失败次数=41  (error=41)
+2026-12-09 15:05:47,437 - INFO -   https://zby.130519.xyz  失败次数=19  (error=19)
+2026-12-09 15:05:47,437 - INFO -   https://live.264788.xyz  失败次数=17  (error=17)
+2026-12-09 15:05:47,437 - INFO -   https://hls-gateway.vpstv.net  失败次数=16  (failed=16)
+2026-12-09 15:05:47,437 - INFO -   http://iptv.huuc.edu.cn  失败次数=7  (timeout=7)
+2026-12-09 15:05:47,437 - INFO -   https://smart.pendy.dpdns.org  失败次数=7  (error=7)
+2026-12-09 15:05:47,437 - INFO -   http://php.jdshipin.com  失败次数=7  (failed=2, timeout=5)
+2026-12-09 15:05:47,437 - INFO -   http://101.66.199.201:9901  失败次数=5  (timeout=5)
+2026-12-09 15:05:47,437 - INFO -   http://207.56.13.146:81  失败次数=5  (timeout=5)
+2026-12-09 15:05:47,437 - INFO -   https://www.freetv.top  失败次数=5  (failed=4, timeout=1)
+2026-12-09 15:05:47,437 - INFO -   http://[2409:8087:1a01:df::4077]  失败次数=5  (error=5)
+2026-12-09 15:05:47,437 - INFO -   http://bztv.tvbus.cc:8081  失败次数=4  (error=4)
+2026-12-09 15:05:47,437 - INFO -   http://222.223.41.27:8888  失败次数=4  (timeout=4)
+2026-12-09 15:05:47,437 - INFO -   http://[2409:8087:1a0a:df::404b]  失败次数=4  (error=4)
+2026-12-09 15:05:47,437 - INFO -   http://101.66.198.48:9901  失败次数=3  (timeout=3)
+2026-12-09 15:05:47,437 - INFO -   http://198.204.228.26  失败次数=3  (error=3)
+2026-12-09 15:05:47,437 - INFO -   http://204.12.221.218:8181  失败次数=3  (error=3)
+2026-12-09 15:05:47,437 - INFO -   http://ottrrs.hl.chinamobile.com  失败次数=3  (timeout=3)
+2026-12-09 15:05:47,437 - INFO -   http://z.b.bkpcp.top  失败次数=3  (timeout=3)
+2026-12-09 15:05:47,437 - INFO -   https://txmov2.a.kwimgs.com  失败次数=3  (failed=1, timeout=2)
+2026-12-09 15:05:47,437 - INFO -   https://liveout.xntv.tv  失败次数=3  (timeout=3)
+2026-12-09 15:05:47,437 - INFO -   https://litv.tzh911.qzz.io  失败次数=3  (error=3)
+2026-12-09 15:05:47,437 - INFO -   http://222.169.85.8:9901  失败次数=2  (timeout=2)
+2026-12-09 15:05:47,437 - INFO -   http://173.208.212.130:8181  失败次数=2  (error=2)
+2026-12-09 15:05:47,437 - INFO -   http://gslbmgsplive.miguvideo.com  失败次数=2  (failed=2)
+2026-12-09 15:05:47,437 - INFO -   http://rrs01.hw.gmcc.net:8088  失败次数=2  (timeout=2)
+2026-12-09 15:05:47,437 - INFO -   http://ott.mobaibox.com  失败次数=2  (timeout=2)
+2026-12-09 15:05:47,437 - INFO -   http://38.64.72.148:80  失败次数=2  (failed=2)
+2026-12-09 15:05:47,437 - INFO -   http://bp-resource-dfl.bestv.cn  失败次数=2  (timeout=2)
+2026-12-09 15:05:47,437 - INFO -   http://101.66.199.46:9901  失败次数=2  (timeout=2)
+2026-12-09 15:05:47,437 - INFO -   http://112.123.243.37:50085  失败次数=2  (timeout=2)
+2026-12-09 15:05:47,437 - INFO -   https://7612-5516-affc-d88b.kylintv.tv  失败次数=2  (error=2)
+2026-12-09 15:05:47,437 - INFO -   https://cdn6.163189.xyz  失败次数=2  (error=2)
+2026-12-09 15:05:47,437 - INFO -   http://cctvtxyh5c.liveplay.myqcloud.com  失败次数=2  (failed=2)
+2026-12-09 15:05:47,437 - INFO -   https://cdn12.178.indevs.in  失败次数=2  (failed=2)
+2026-12-09 15:05:47,437 - INFO -   http://112.30.73.119:229  失败次数=1  (error=1)
+2026-12-09 15:05:47,437 - INFO -   http://112.30.73.119:9901  失败次数=1  (error=1)
+2026-12-09 15:05:47,437 - INFO -   https://migu.188766.xyz  失败次数=1  (error=1)
+2026-12-09 15:05:47,437 - INFO -   http://223.78.65.165:9901  失败次数=1  (timeout=1)
+2026-12-09 15:05:47,437 - INFO -   https://myip.pdtvhd.com  失败次数=1  (failed=1)
+2026-12-09 15:05:47,437 - INFO -   http://shangyan-livod-cdn.cmsrict.com  失败次数=1  (timeout=1)
+2026-12-09 15:05:47,437 - INFO -   http://69.30.245.50  失败次数=1  (error=1)
+2026-12-09 15:05:47,437 - INFO -   http://[2409:8087:1a01:df::4033]  失败次数=1  (error=1)
+2026-12-09 15:05:47,437 - INFO -   http://[2409:8087:1:20:20::2c]  失败次数=1  (error=1)
+2026-12-09 15:05:47,438 - INFO -   http://[2409:8087:1a0b:df::4013]  失败次数=1  (error=1)
+2026-12-09 15:05:47,438 - INFO -   http://gxyd.484947.xyz  失败次数=1  (failed=1)
+2026-12-09 15:05:47,438 - INFO -   https://epg.pw  失败次数=1  (timeout=1)
+2026-12-09 15:05:47,438 - INFO -   http://101.66.194.151:9901  失败次数=1  (timeout=1)
+2026-12-09 15:05:47,438 - INFO -   http://111.59.139.82:11888  失败次数=1  (timeout=1)
+2026-12-09 15:05:47,438 - INFO -   http://tvcdn.stream3.hndt.com  失败次数=1  (failed=1)
+2026-12-09 15:05:47,438 - INFO -   http://113.96.132.22  失败次数=1  (failed=1)
+2026-12-09 15:05:47,438 - INFO -   https://idclive.hljtv.com:4430  失败次数=1  (timeout=1)
+2026-12-09 15:05:47,438 - INFO -   http://175.8.214.163:9002  失败次数=1  (timeout=1)
+2026-12-09 15:05:47,438 - INFO -   http://107.150.60.122  失败次数=1  (timeout=1)
+2026-12-09 15:05:47,438 - INFO -   http://[2409:8087:1a01:df::4030]  失败次数=1  (error=1)
+2026-12-09 15:05:47,438 - INFO -   http://goo.bkpcp.top  失败次数=1  (timeout=1)
+2026-12-09 15:05:47,438 - INFO -   http://[2409:8087:2001:20:2800:0:df6e:eb0b]  失败次数=1  (error=1)
+2026-12-09 15:05:47,438 - INFO -   http://43.152.224.209  失败次数=1  (timeout=1)
+2026-12-09 15:05:47,438 - INFO -   http://smt.1678520.xyz  失败次数=1  (failed=1)
+2026-12-09 15:05:47,438 - INFO -   http://cdn9.163189.xyz  失败次数=1  (timeout=1)
+2026-12-09 15:05:47,438 - INFO -   http://php.jdshipin.com:8880  失败次数=1  (timeout=1)
+2026-12-09 15:05:47,438 - INFO -   http://phoneal.qing.mgtv.com  失败次数=1  (failed=1)
+2026-12-09 15:05:47,438 - INFO -   http://t.061899.xyz  失败次数=1  (failed=1)
+2026-12-09 15:05:47,438 - INFO -   http://[2409:8087:5e00:24::2d]  失败次数=1  (error=1)
+2026-12-09 15:05:47,438 - INFO -   http://[2409:8087:1a0b:df::4002]  失败次数=1  (error=1)
+2026-12-09 15:05:47,438 - INFO -   http://[2409:8087:2001:20:2800:0:df6e:eb18]  失败次数=1  (error=1)
+2026-12-09 15:05:47,438 - INFO -   https://iptv.catvod.com  失败次数=1  (failed=1)
+2026-12-09 15:05:47,438 - INFO -   http://31.43.191.125:8080  失败次数=1  (failed=1)
+2026-12-09 15:05:47,438 - INFO - [质量检测] 完成
+2026-12-09 15:05:47,439 - INFO - [频道] CCTV1 线路从 11 截断至 8
+2026-12-09 15:05:47,439 - INFO - [频道] CCTV2 线路从 15 截断至 8
+2026-12-09 15:05:47,439 - INFO - [频道] CCTV4 线路从 13 截断至 8
+2026-12-09 15:05:47,440 - INFO - [频道] CCTV8 线路从 9 截断至 8
+2026-12-09 15:05:47,440 - INFO - [频道] CCTV11 线路从 12 截断至 8
+2026-12-09 15:05:47,441 - INFO - [频道] CCTV12 线路从 15 截断至 8
+2026-12-09 15:05:47,441 - INFO - [频道] CCTV13 线路从 19 截断至 8
+2026-12-09 15:05:47,441 - INFO - [频道] CCTV14 线路从 13 截断至 8
+2026-12-09 15:05:47,442 - INFO - [频道] CCTV15 线路从 13 截断至 8
+2026-12-09 15:05:47,442 - INFO - [频道] CCTV17 线路从 9 截断至 8
+2026-12-09 15:05:47,443 - INFO - [频道] 湖南卫视 线路从 9 截断至 8
+2026-12-09 15:05:47,443 - INFO - [频道] 浙江卫视 线路从 12 截断至 8
+2026-12-09 15:05:47,443 - INFO - [频道] 东方卫视 线路从 10 截断至 8
+2026-12-09 15:05:47,444 - INFO - [频道] 重庆卫视 线路从 14 截断至 8
+2026-12-09 15:05:47,444 - INFO - [频道] 东南卫视 线路从 10 截断至 8
+2026-12-09 15:05:47,444 - INFO - [频道] 广东卫视 线路从 10 截断至 8
+2026-12-09 15:05:47,444 - INFO - [频道] 广西卫视 线路从 14 截断至 8
+2026-12-09 15:05:47,445 - INFO - [频道] 甘肃卫视 线路从 11 截断至 8
+2026-12-09 15:05:47,445 - INFO - [频道] 贵州卫视 线路从 9 截断至 8
+2026-12-09 15:05:47,445 - INFO - [频道] 黑龙江卫视 线路从 9 截断至 8
+2026-12-09 15:05:47,446 - INFO - [频道] 江西卫视 线路从 15 截断至 8
+2026-12-09 15:05:47,446 - INFO - [频道] 吉林卫视 线路从 10 截断至 8
+2026-12-09 15:05:47,446 - INFO - [频道] 内蒙古卫视 线路从 9 截断至 8
+2026-12-09 15:05:47,447 - INFO - [频道] 辽宁卫视 线路从 10 截断至 8
+2026-12-09 15:05:47,447 - INFO - [频道] 宁夏卫视 线路从 12 截断至 8
+2026-12-09 15:05:47,447 - INFO - [频道] 青海卫视 线路从 9 截断至 8
+2026-12-09 15:05:47,447 - INFO - [频道] 山东卫视 线路从 10 截断至 8
+2026-12-09 15:05:47,447 - INFO - [频道] 天津卫视 线路从 18 截断至 8
